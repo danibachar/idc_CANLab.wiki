@@ -15,7 +15,7 @@ As both R and Python are scripting/programming languages that are being used for
 
 * [GCA with Mirman - in R](http://www.danmirman.org/gca)
 * [GCA in python](https://github.com/dssg/growth-curves)
-* [R cheat chats for lmer and glmer functions] (https://stats.stackexchange.com/questions/13166/rs-lmer-cheat-sheet)
+* [R cheat chats for lmer and glmer functions](https://stats.stackexchange.com/questions/13166/rs-lmer-cheat-sheet)
 * [Modeling psychophysical data at the population-level:The generalized linear mixed model](https://core.ac.uk/reader/53855715)
 * [R - lmer vs glmer](https://stats.stackexchange.com/questions/226946/r-lmer-vs-glmer)
 * [The lme4 R pacakge](https://cran.r-project.org/web/packages/lme4/lme4.pdf)
