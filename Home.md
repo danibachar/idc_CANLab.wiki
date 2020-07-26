@@ -10,7 +10,7 @@ Please read and follow instructions bellow before the tutorial meeting.
 3. Make sure you are using a Chrome browser, if not, see [link](https://support.google.com/chrome/answer/95346?co=GENIE.Platform%3DDesktop&hl=en&oco=0)
 
 
-How to use idc_CANLab notebook
+## How to use idc_CANLab notebook
 1. Log into your Google account.
 
 2. Open the following URL in your Chrome browser - https://colab.research.google.com Your browser would display the following screen (assuming that you are logged into your Google Drive)
