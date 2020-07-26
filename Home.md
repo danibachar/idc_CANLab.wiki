@@ -43,6 +43,6 @@ How to use idc_CANLab notebook
 ![image 7.3](https://github.com/danibachar/idc_CANLab/blob/master/images/7.3.png)
 
 
-### a similar demonstration can be found in the following clip [https://drive.google.com/file/d/1jg1SQKS-4FLFlMtKcqgrMFwKeh2uxqVw/view?usp=sharing](link).
+### a similar demonstration can be found in the following clip [link](https://drive.google.com/file/d/1jg1SQKS-4FLFlMtKcqgrMFwKeh2uxqVw/view?usp=sharing)
 
 
