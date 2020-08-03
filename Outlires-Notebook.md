@@ -1,8 +1,3 @@
-
-
-[Guidance Movie](https://idc-il.zoom.us/rec/play/tMZ5c7_--Gk3GdOR5QSDV6csW9W7f6ms1iIf_fYKzkrkUnUBYVClYOBHM7aJnscfFkswm6BgvjcfOzls?startTime=1596087659000&_x_zm_rtaid=qUCah859R3SX6nDQntRXBQ.1596105458482.ba78ecf07f727fc770d7c9b4c85b9f31&_x_zm_rhtaid=484) - This is an online session (done on July 30, 2020) on how to use the Outliers.ipy notebook. Its purposes and main features.
-
-
 ## How to use idc_CANLab notebook
 1. Log into your Google account.
 
