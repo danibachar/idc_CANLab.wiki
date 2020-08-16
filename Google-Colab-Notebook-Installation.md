@@ -21,7 +21,7 @@
 
 ![image 5](https://github.com/danibachar/idc_CANLab/blob/master/images/5.png)
 
-7. a list of notebooks will appear, click the notebooks/Outlires_Lean.ipynb
+7. a list of notebooks will appear, click the notebooks/Data_Pre_processing.ipynb
 
 ![image 6](https://github.com/danibachar/idc_CANLab/blob/master/images/6.png)
 
