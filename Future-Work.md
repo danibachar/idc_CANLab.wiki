@@ -4,12 +4,12 @@ We build three project ideas, each described briefly below.
 ***
 ***
 
-## Upgrade XXX (this tool name) to a full website and other new features
+## Web-based application 
 Most of the tool users are psychologically students in their first researchers. An eye-tracking experiment includes large analysis and cleaning of data sets. While this tool is designed for that purpose we plan to transfer it to a full website and upgrade the support it gives.
 
 The Backend code will be written in Python, and it is already organized into modules.
 Most of the work will be to design and build a simple Web Application that will allow the same functionality that the notebook supply.
-What will be needed is some Cloud Provider account to deploy the backend to and server the static web site that will be built.
+What will be needed is a Cloud Provider account to deploy the backend to and serve the static web site that will be built.
 
 ## Future Work List:
 ### 1. Extra Features for the notebook:
